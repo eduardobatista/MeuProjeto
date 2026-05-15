@@ -1,0 +1,9 @@
+[project]
+name = "meuprojeto"
+version = "0.1.0"
+description = "Meu Projeto Python Bacana"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.4.4",
+]
