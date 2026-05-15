@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "meuprojeto"
 version = "0.1.0"
@@ -6,11 +10,6 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "numpy>=2.2.0",
-]
-
-[tool.uv.workspace]
-members = [
-    "meuprojeto",
 ]
 
 [tool.setuptools.packages.find]
